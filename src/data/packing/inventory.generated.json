@@ -1,0 +1,2657 @@
+{
+  "syncedAt": "2026-12-20T14:43:13.264Z",
+  "items": [
+    {
+      "id": "tamron-70-180mm-f2-8-g2",
+      "quantity": 1,
+      "name": "Tamron 70-180mm f2.8 G2",
+      "bag": "Hand Carry (Small)",
+      "category": "Others",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "electric-air-pump",
+      "quantity": 1,
+      "name": "Electric Air Pump",
+      "bag": "Check-In",
+      "category": "Baby",
+      "owner": "family",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "family"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sand-toys-bucket-spade",
+      "quantity": 1,
+      "name": "Sand toys (bucket + spade)",
+      "bag": "Unassigned",
+      "category": "Baby",
+      "owner": "family",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "(family) beach toys",
+      "tags": [
+        "beach",
+        "family"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "sunglasses-family",
+      "quantity": 2,
+      "name": "Sunglasses (family)",
+      "bag": "Hand Carry (Small)",
+      "category": "Baby",
+      "owner": "family",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Leisure & sunny trips with (family)",
+      "tags": [
+        "beach",
+        "day_trip",
+        "family",
+        "hot_weather"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "frisbee",
+      "quantity": 1,
+      "name": "Frisbee",
+      "bag": "Unassigned",
+      "category": "Beach",
+      "owner": "family",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Beach play",
+      "tags": [
+        "beach",
+        "family"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "ripcurl-shorts",
+      "quantity": 1,
+      "name": "Ripcurl Shorts",
+      "bag": "Check-In",
+      "category": "Beach",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "ripcurl-t-shirt",
+      "quantity": 1,
+      "name": "Ripcurl T-Shirt",
+      "bag": "Check-In",
+      "category": "Beach",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "arrow-casual-jacket",
+      "quantity": 1,
+      "name": "Arrow Casual Jacket",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "cold_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "briefs",
+      "quantity": 1,
+      "name": "Briefs",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "business-formal-shirts",
+      "quantity": 1,
+      "name": "Business Formal Shirts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "business-formal-trousers",
+      "quantity": 1,
+      "name": "Business Formal Trousers",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "business-suit-jacket",
+      "quantity": 1,
+      "name": "Business Suit Jacket",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "cold_weather",
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "casual-shirts",
+      "quantity": 1,
+      "name": "Casual Shirts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "casual-shorts",
+      "quantity": 1,
+      "name": "Casual Shorts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "fabric-stretch-belt",
+      "quantity": 1,
+      "name": "Fabric Stretch Belt",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "formal-leather-belt-black",
+      "quantity": 1,
+      "name": "Formal Leather Belt - Black",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "formal-leather-belt-brown",
+      "quantity": 1,
+      "name": "Formal Leather Belt - Brown",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "hla-jacket",
+      "quantity": 1,
+      "name": "HLA Jacket",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "cold_weather"
+      ],
+      "weather": [
+        "Cold"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "jeans",
+      "quantity": 1,
+      "name": "Jeans",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "katmandu-down-jacket",
+      "quantity": 1,
+      "name": "Katmandu Down Jacket",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "cold_weather"
+      ],
+      "weather": [
+        "Very Cold"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "night-wear-shorts",
+      "quantity": 1,
+      "name": "Night-wear Shorts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "night-wear-t-shirts",
+      "quantity": 1,
+      "name": "Night-wear T-Shirts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "polo-t-shirts",
+      "quantity": 1,
+      "name": "Polo T-Shirts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "round-neck-t-shirts",
+      "quantity": 1,
+      "name": "Round Neck T-Shirts",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "vests",
+      "quantity": 1,
+      "name": "Vests",
+      "bag": "Check-In",
+      "category": "Clothes",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "bose-earphones",
+      "quantity": 1,
+      "name": "Bose Earphones",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "bose-qc-45-headset",
+      "quantity": 1,
+      "name": "Bose QC 45 Headset",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "garmin-watch",
+      "quantity": 1,
+      "name": "Garmin Watch",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "garmin-watch-charger",
+      "quantity": 1,
+      "name": "Garmin Watch Charger",
+      "bag": "Check-In",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "hdmi-cable",
+      "quantity": 1,
+      "name": "HDMI Cable",
+      "bag": "Check-In",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "jbl-speaker",
+      "quantity": 1,
+      "name": "JBL Speaker",
+      "bag": "Check-In",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "kindle-small",
+      "quantity": 1,
+      "name": "Kindle (Small)",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "kindle-scribe-10-inch",
+      "quantity": 1,
+      "name": "Kindle Scribe 10-inch",
+      "bag": "Laptop Bag",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "lego-cable-pouch",
+      "quantity": 1,
+      "name": "Lego Cable Pouch",
+      "bag": "Check-In",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "- International Adapter - 100W Adapter - Lightening Cable x1 - Apple USB-C Cable x1 - Insta360 USB-C Cable x1 - Micro-USB Cable x1 - USB-C to HDMI Adapter",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "phone-stand",
+      "quantity": 1,
+      "name": "Phone Stand",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": true,
+      "notes": "- Mainly for (family) to watch videos",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "portable-fan",
+      "quantity": 1,
+      "name": "Portable Fan",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "- For Hot and Humid Areas",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Hot"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "power-bank-3-in-1-cable",
+      "quantity": 1,
+      "name": "Power Bank + 3-in-1 Cable",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "remarkable-move",
+      "quantity": 1,
+      "name": "Remarkable Move",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "sony-earphones-family",
+      "quantity": 1,
+      "name": "Sony Earphones (family)",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "family",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "ipad-10-inch-pencil-kb",
+      "quantity": 1,
+      "name": "iPad 10 Inch + Pencil (KB)",
+      "bag": "Laptop Bag",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "ipad-10-inch-pencil-s",
+      "quantity": 1,
+      "name": "iPad 10 Inch + Pencil (S)",
+      "bag": "Laptop Bag",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "iphone-14-pro-max",
+      "quantity": 1,
+      "name": "iPhone 14 Pro Max",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "iphone-16-pro-max",
+      "quantity": 1,
+      "name": "iPhone 16 Pro Max",
+      "bag": "Hand Carry (Small)",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "remarkable-pro-11-inch",
+      "quantity": 1,
+      "name": "reMarkable Pro 11-Inch",
+      "bag": "Laptop Bag",
+      "category": "Electronics",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "australia-cap",
+      "quantity": 1,
+      "name": "Australia Cap",
+      "bag": "Check-In",
+      "category": "Fashion",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "casio-white-g-shock",
+      "quantity": 1,
+      "name": "Casio White G-Shock",
+      "bag": "Check-In",
+      "category": "Fashion",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "decathlon-glasses",
+      "quantity": 1,
+      "name": "Decathlon Glasses",
+      "bag": "Check-In",
+      "category": "Fashion",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "ermenegildo-glasses",
+      "quantity": 1,
+      "name": "Ermenegildo Glasses",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "lenskart-glasses-blue-and-gold",
+      "quantity": 1,
+      "name": "Lenskart Glasses (Blue and Gold)",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any",
+        "Hot"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "longines-watch",
+      "quantity": 1,
+      "name": "Longines Watch",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "makobara-side-bag",
+      "quantity": 1,
+      "name": "Makobara Side Bag",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "puma-cap",
+      "quantity": 1,
+      "name": "Puma Cap",
+      "bag": "Check-In",
+      "category": "Fashion",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "rayban-glasses",
+      "quantity": 1,
+      "name": "Rayban Glasses",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "tissot-automatic-watch",
+      "quantity": 1,
+      "name": "Tissot Automatic Watch",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "titan-edge-watch",
+      "quantity": 1,
+      "name": "Titan Edge Watch",
+      "bag": "Hand Carry (Small)",
+      "category": "Fashion",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "adidas-sneakers",
+      "quantity": 1,
+      "name": "Adidas Sneakers",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "brown-formal-shoes",
+      "quantity": 1,
+      "name": "Brown Formal Shoes",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "brown-sneakers",
+      "quantity": 1,
+      "name": "Brown Sneakers",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "casual-socks",
+      "quantity": 1,
+      "name": "Casual Socks",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "cream-sneakers",
+      "quantity": 1,
+      "name": "Cream Sneakers",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "japanese-sandals",
+      "quantity": 1,
+      "name": "Japanese Sandals",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "rip-curl-flip-flops",
+      "quantity": 1,
+      "name": "RIP Curl Flip Flops",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "skechers-slip-ons",
+      "quantity": 1,
+      "name": "Skechers Slip-Ons",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "waterproof-sandals",
+      "quantity": 1,
+      "name": "Waterproof Sandals",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather",
+        "rainy_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "white-sneakers",
+      "quantity": 1,
+      "name": "White Sneakers",
+      "bag": "Check-In",
+      "category": "Footwear",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "adidas-running-shoes",
+      "quantity": 1,
+      "name": "Adidas Running Shoes",
+      "bag": "Check-In",
+      "category": "Gym",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "fitness",
+        "hiking"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sports-shorts",
+      "quantity": 1,
+      "name": "Sports Shorts",
+      "bag": "Check-In",
+      "category": "Gym",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "fitness",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sports-socks",
+      "quantity": 1,
+      "name": "Sports Socks",
+      "bag": "Check-In",
+      "category": "Gym",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "fitness"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sports-t-shirts",
+      "quantity": 1,
+      "name": "Sports T-Shirts",
+      "bag": "Check-In",
+      "category": "Gym",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "fitness",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "family-passports",
+      "quantity": 1,
+      "name": "Family passports",
+      "bag": "Hand Carry (Small)",
+      "category": "ID",
+      "owner": "family",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "family",
+        "fitness"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "passport",
+      "quantity": 1,
+      "name": "Passport",
+      "bag": "Hand Carry (Small)",
+      "category": "ID",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "fitness"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "singapore-residence-pass",
+      "quantity": 1,
+      "name": "Singapore residence pass",
+      "bag": "Hand Carry (Small)",
+      "category": "ID",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "health-insurance-card",
+      "quantity": 1,
+      "name": "Health insurance card",
+      "bag": "Hand Carry (Small)",
+      "category": "ID",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "family-residence-passes",
+      "quantity": 1,
+      "name": "Family residence passes",
+      "bag": "Hand Carry (Small)",
+      "category": "ID",
+      "owner": "family",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "family"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "cards-singapore",
+      "name": "Credit and debit cards (Singapore)",
+      "bag": "Hand Carry (Small)",
+      "category": "Money",
+      "quantity": 1,
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "cash-sgd-plus-vnd",
+      "quantity": 1,
+      "name": "Cash (SGD, plus VND)",
+      "bag": "Hand Carry (Small)",
+      "category": "Money",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "Notes and small change.",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "wallet",
+      "quantity": 1,
+      "name": "Wallet",
+      "bag": "Hand Carry (Small)",
+      "category": "Money",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "flight-bluetooth-tx",
+      "quantity": 1,
+      "name": "Flight Bluetooth TX",
+      "bag": "Hand Carry (Small)",
+      "category": "Others",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "lapis-bard-pen",
+      "quantity": 1,
+      "name": "Lapis Bard Pen",
+      "bag": "Hand Carry (Small)",
+      "category": "Others",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "neck-pillow",
+      "quantity": 1,
+      "name": "Neck Pillow",
+      "bag": "Hand Carry (Small)",
+      "category": "Others",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "home-keys-and-access-card",
+      "quantity": 1,
+      "name": "Home keys and access card",
+      "bag": "Hand Carry (Small)",
+      "category": "Others",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": true
+    },
+    {
+      "id": "camera-sling-bag-camera-1-lens",
+      "quantity": 1,
+      "name": "Camera Sling Bag (Camera + 1 Lens)",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Minimalist sling bag",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "camera-tripod-new",
+      "quantity": 1,
+      "name": "Camera Tripod New",
+      "bag": "Check-In",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "dji-pocket-osmo-3-creator-kit",
+      "quantity": 1,
+      "name": "DJI Pocket Osmo 3 Creator Kit",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Gimbal-stabilized video camera",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "godox-flash-and-mounts",
+      "quantity": 1,
+      "name": "Godox Flash and Mounts",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "insta360-3s-cover-monopod",
+      "quantity": 1,
+      "name": "Insta360 3S + Cover + Monopod",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "insta360-3s-neck-band",
+      "quantity": 1,
+      "name": "Insta360 3S Neck Band",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "insta360-go-3s-ii-monopod",
+      "quantity": 1,
+      "name": "Insta360 GO 3S II + Monopod",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Tiny action camera with monopod",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "large-camera-bag-35l",
+      "quantity": 1,
+      "name": "Large Camera Bag (35L)",
+      "bag": "Check-In",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Full gear loadout bag",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "large-tripod-for-sony-camera",
+      "quantity": 1,
+      "name": "Large Tripod for Sony Camera",
+      "bag": "Check-In",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Full-size tripod",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "lowepro-camera-3-lens-bag",
+      "quantity": 1,
+      "name": "LowePro Camera + 3 lens bag",
+      "bag": "Check-In",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Padded bag for camera + 3 lenses",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "lumix-lx100-ii-panasonic-camera",
+      "quantity": 1,
+      "name": "Lumix LX100 II Panasonic Camera",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Compact camera, 4/3 sensor",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "mobile-selfie-stick",
+      "quantity": 1,
+      "name": "Mobile Selfie Stick",
+      "bag": "Check-In",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": true,
+      "notes": "",
+      "tags": [
+        "day_trip",
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "remote-trigger-for-sony",
+      "quantity": 1,
+      "name": "Remote Trigger for Sony",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "sigma-24-70mm-art-f2-8",
+      "quantity": 1,
+      "name": "Sigma 24-70mm Art f2.8",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Standard zoom lens",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "small-camera-bag-for-sony",
+      "quantity": 1,
+      "name": "Small Camera Bag for Sony",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "small-tripod-for-lumix-sony",
+      "quantity": 1,
+      "name": "Small Tripod for Lumix / Sony",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Compact travel tripod",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sony-85mm-f1-8",
+      "quantity": 1,
+      "name": "Sony 85mm f1.8",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Portrait prime lens",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sony-alpha-7-iv",
+      "quantity": 1,
+      "name": "Sony Alpha 7 IV",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Camera body, 33MP full-frame",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "sony-camera-charger-kit",
+      "quantity": 1,
+      "name": "Sony Camera Charger Kit",
+      "bag": "Check-In",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "tamron-16-30mm-f2-8",
+      "quantity": 1,
+      "name": "Tamron 16-30mm f2.8",
+      "bag": "Hand Carry (Small)",
+      "category": "Photography",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Wide-angle zoom lens",
+      "tags": [
+        "photography"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "arrival-document-submission",
+      "quantity": 1,
+      "name": "Arrival Document Submission",
+      "bag": "Digital",
+      "category": "Pre-Flight",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "pre-flight"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "check-departure-terminal-and-gate",
+      "quantity": 1,
+      "name": "Check Departure Terminal and Gate",
+      "bag": "Digital",
+      "category": "Pre-Flight",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "pre-flight"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "customs-document-submission",
+      "quantity": 1,
+      "name": "Customs Document Submission",
+      "bag": "Digital",
+      "category": "Pre-Flight",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "pre-flight"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "visa-documents",
+      "quantity": 1,
+      "name": "Visa Documents",
+      "bag": "Digital",
+      "category": "Pre-Flight",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "pre-flight"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swim-cap",
+      "quantity": 1,
+      "name": "Swim Cap",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swim-innerwear-speedo",
+      "quantity": 1,
+      "name": "Swim Innerwear Speedo",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swim-shorts",
+      "quantity": 1,
+      "name": "Swim Shorts",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swim-t-shirts",
+      "quantity": 1,
+      "name": "Swim T-Shirts",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "hot_weather",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swimming-goggles",
+      "quantity": 1,
+      "name": "Swimming Goggles",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swimming-towels",
+      "quantity": 1,
+      "name": "Swimming Towels",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swimming-ball",
+      "quantity": 1,
+      "name": "Swimming ball",
+      "bag": "Unassigned",
+      "category": "Swimming",
+      "owner": "family",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Pool/beach play",
+      "tags": [
+        "beach",
+        "family",
+        "swimming"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "waterproof-phone-case",
+      "quantity": 1,
+      "name": "Waterproof phone case",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "rainy_weather",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "waterproof-pouch",
+      "quantity": 1,
+      "name": "Waterproof pouch",
+      "bag": "Check-In",
+      "category": "Swimming",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "beach",
+        "rainy_weather",
+        "swimming"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "bath-towels",
+      "quantity": 1,
+      "name": "Bath Towels",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "body-hair-trimmer",
+      "quantity": 1,
+      "name": "Body Hair Trimmer",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Ceramic Trimmer",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "comb",
+      "quantity": 1,
+      "name": "Comb",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "eczema-cream-elomet",
+      "quantity": 1,
+      "name": "Eczema Cream (Elomet)",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "face-moisturizer",
+      "quantity": 1,
+      "name": "Face Moisturizer",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "face-scrub",
+      "quantity": 1,
+      "name": "Face Scrub",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "face-serum",
+      "quantity": 1,
+      "name": "Face Serum",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "face-sunscreen",
+      "quantity": 1,
+      "name": "Face Sunscreen",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "hot_weather"
+      ],
+      "weather": [
+        "Any",
+        "Hot"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "face-wash",
+      "quantity": 1,
+      "name": "Face Wash",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "faceshop-perfume",
+      "quantity": 1,
+      "name": "Faceshop Perfume",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "garbage-bags",
+      "quantity": 1,
+      "name": "Garbage Bags",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "hair-serum",
+      "quantity": 1,
+      "name": "Hair Serum",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "hair-thickening-conditioner",
+      "quantity": 1,
+      "name": "Hair Thickening Conditioner",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "inox-titan-perfume",
+      "quantity": 1,
+      "name": "INOX Titan Perfume",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "leatherman-multi-purpose-tool",
+      "quantity": 1,
+      "name": "Leatherman Multi-Purpose Tool",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "nail-clipper",
+      "quantity": 1,
+      "name": "Nail Clipper",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "nose-trimmer",
+      "quantity": 1,
+      "name": "Nose Trimmer",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "oralb-brush-charger",
+      "quantity": 1,
+      "name": "OralB Brush Charger",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "oralb-electric-brush",
+      "quantity": 1,
+      "name": "OralB Electric Brush",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "philips-portable-floss",
+      "quantity": 1,
+      "name": "Philips Portable Floss",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "selenium-1-shampoo",
+      "quantity": 1,
+      "name": "Selenium 1+ Shampoo",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "selenium-2-shampoo",
+      "quantity": 1,
+      "name": "Selenium 2+ Shampoo",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "shaving-kit",
+      "quantity": 1,
+      "name": "Shaving Kit",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "- Razor - Shaving Foam - Shaving Balm / Aftershave - Razor Blades",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "swiss-multi-purpose-tool",
+      "quantity": 1,
+      "name": "Swiss Multi-Purpose Tool",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "tongue-cleaner",
+      "quantity": 1,
+      "name": "Tongue Cleaner",
+      "bag": "Check-In",
+      "category": "Toiletries",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "mosquito-repellent-spray-cream",
+      "quantity": 1,
+      "name": "Mosquito Repellent (Spray / Cream)",
+      "bag": "Check-In",
+      "category": "Weather",
+      "owner": "family",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "Must-pack when traveling with (family)",
+      "tags": [
+        "family",
+        "hiking",
+        "hot_weather"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "rain-coats",
+      "quantity": 1,
+      "name": "Rain Coats",
+      "bag": "Check-In",
+      "category": "Weather",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "rainy_weather"
+      ],
+      "weather": [
+        "Rainy"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "umbrella-blue-pocket",
+      "quantity": 1,
+      "name": "Umbrella Blue Pocket",
+      "bag": "Check-In",
+      "category": "Weather",
+      "owner": "shared",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "rainy_weather"
+      ],
+      "weather": [],
+      "inDbTrip": false
+    },
+    {
+      "id": "umbrella-black",
+      "quantity": 1,
+      "name": "Umbrella (black)",
+      "bag": "Check-In",
+      "category": "Weather",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "rainy_weather",
+        "work"
+      ],
+      "weather": [
+        "Rainy"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "formal-socks",
+      "quantity": 1,
+      "name": "Formal Socks",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "formal",
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "jabra-65-flex-2-headset-usb-3-1-to-usb-c-adapter",
+      "quantity": 1,
+      "name": "Jabra 65 Flex 2 Headset + USB 3.1 to USB-C Adapter",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": true,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "laptop-stand",
+      "quantity": 1,
+      "name": "Laptop Stand",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "macbook-pro-m4",
+      "quantity": 1,
+      "name": "MacBook Pro M4",
+      "bag": "Laptop Bag",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "mouse-pad",
+      "quantity": 1,
+      "name": "Mouse Pad",
+      "bag": "Laptop Bag",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "nuphy-keyboard-with-case",
+      "quantity": 1,
+      "name": "NuPhy Keyboard with Case",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "portable-monitor-stand",
+      "quantity": 1,
+      "name": "Portable Monitor + Stand",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "work-cable-kit",
+      "quantity": 1,
+      "name": "Work Cable Kit",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "- Logitech Mouse - Laptop Charging Cable - Plaud Pin - USB-C Cable - Lightening Cable - USB-C Hub for MacBook Pro - Presentation Remote",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "xppen-16-pro-cable-pen",
+      "quantity": 1,
+      "name": "XPPen 16 Pro + Cable + Pen",
+      "bag": "Check-In",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    },
+    {
+      "id": "xppen-wireless-tablet-pen",
+      "quantity": 1,
+      "name": "XPPen Wireless Tablet + Pen",
+      "bag": "Laptop Bag",
+      "category": "Work",
+      "owner": "me",
+      "mustPack": false,
+      "oneDay": false,
+      "notes": "",
+      "tags": [
+        "work"
+      ],
+      "weather": [
+        "Any"
+      ],
+      "inDbTrip": false
+    }
+  ]
+}
