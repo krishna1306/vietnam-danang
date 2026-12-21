@@ -9,9 +9,9 @@ import { roundUp } from './CashSummaryCard'
 function Stepper({ value, onMinus, onPlus, label }: { value: number; onMinus: () => void; onPlus: () => void; label: string }) {
   return (
     <div className="flex items-center gap-1.5">
-      <button type="button" aria-label={`Decrease ${label}`} onClick={onMinus} className="flex h-7 w-7 items-center justify-center rounded-full border border-border text-muted-foreground transition hover:bg-secondary cursor-pointer"><Minus className="h-3.5 w-3.5" /></button>
+      <button type="button" aria-label={`Decrease ${label}`} onClick={onMinus} className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition hover:bg-secondary cursor-pointer"><Minus className="h-3.5 w-3.5" /></button>
       <span className="w-24 text-right font-mono text-sm font-semibold text-foreground">{formatVnd(value)}</span>
-      <button type="button" aria-label={`Increase ${label}`} onClick={onPlus} className="flex h-7 w-7 items-center justify-center rounded-full border border-border text-muted-foreground transition hover:bg-secondary cursor-pointer"><Plus className="h-3.5 w-3.5" /></button>
+      <button type="button" aria-label={`Increase ${label}`} onClick={onPlus} className="flex h-9 w-9 items-center justify-center rounded-full border border-border text-muted-foreground transition hover:bg-secondary cursor-pointer"><Plus className="h-3.5 w-3.5" /></button>
     </div>
   )
 }
@@ -21,9 +21,9 @@ function PartyRow({ icon, label, hint, value, min, max, onChange }: { icon: Reac
     <div className="flex items-center justify-between gap-3">
       <span className="flex items-center gap-2 text-sm font-semibold text-foreground">{icon}<span>{label}<span className="block text-[11px] font-normal text-muted-foreground">{hint}</span></span></span>
       <div className="flex items-center gap-1.5">
-        <button type="button" aria-label={`Fewer ${label.toLowerCase()}`} disabled={value <= min} onClick={() => onChange(value - 1)} className="flex h-8 w-8 items-center justify-center rounded-full border border-border bg-card transition hover:bg-secondary disabled:opacity-40 cursor-pointer"><Minus className="h-4 w-4" /></button>
+        <button type="button" aria-label={`Fewer ${label.toLowerCase()}`} disabled={value <= min} onClick={() => onChange(value - 1)} className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card transition hover:bg-secondary disabled:opacity-40 cursor-pointer"><Minus className="h-4 w-4" /></button>
         <span className="w-8 text-center font-mono text-lg font-bold">{value}</span>
-        <button type="button" aria-label={`More ${label.toLowerCase()}`} disabled={value >= max} onClick={() => onChange(value + 1)} className="flex h-8 w-8 items-center justify-center rounded-full border border-border bg-card transition hover:bg-secondary disabled:opacity-40 cursor-pointer"><Plus className="h-4 w-4" /></button>
+        <button type="button" aria-label={`More ${label.toLowerCase()}`} disabled={value >= max} onClick={() => onChange(value + 1)} className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-card transition hover:bg-secondary disabled:opacity-40 cursor-pointer"><Plus className="h-4 w-4" /></button>
       </div>
     </div>
   )
@@ -150,17 +150,18 @@ export function CashDrawer() {
               <p className="text-[11px] leading-relaxed text-muted-foreground">Ticket prices come from official 2026 lists checked in December 2026 and may change. Boat fares are per boat of two. Child prices follow each site's rules and are checked at the gate. Meals are not included, so add cash for any restaurant that does not take cards.</p>
             </div>
 
-            <div className="border-t border-border bg-card p-5">
-              <dl className="space-y-1 text-sm">
+            <div className="border-t border-border bg-card p-4 sm:p-5">
+              <dl className="hidden space-y-1 text-sm sm:block">
                 <div className="flex justify-between"><dt className="text-muted-foreground">Attraction tickets</dt><dd className="font-mono">{formatVnd(trip.required)}</dd></div>
                 {optionalIncluded > 0 && <div className="flex justify-between"><dt className="text-muted-foreground">Optional extras</dt><dd className="font-mono">{formatVnd(optionalIncluded)}</dd></div>}
                 <div className="flex justify-between"><dt className="text-muted-foreground">Backup cash ({partyLabel(party)})</dt><dd className="font-mono">{formatVnd(bufferTotal)}</dd></div>
               </dl>
-              <div className="mt-3 flex items-end justify-between border-t border-border pt-3">
+              <p className="text-[11px] text-muted-foreground sm:hidden">Tickets {formatVnd(trip.required + optionalIncluded)} + backup {formatVnd(bufferTotal)}</p>
+              <div className="flex items-end justify-between sm:mt-3 sm:border-t sm:border-border sm:pt-3">
                 <span className="font-display text-lg font-semibold text-foreground">Carry about</span>
-                <span className="font-mono text-2xl font-bold text-primary">{formatVnd(roundUp(grandTotal))}</span>
+                <span className="font-mono text-xl font-bold text-primary sm:text-2xl">{formatVnd(roundUp(grandTotal))}</span>
               </div>
-              <p className="mt-1 text-right text-[11px] text-muted-foreground">Exact total {formatVnd(grandTotal)}, rounded up to the next 100,000</p>
+              <p className="mt-1 hidden text-right text-[11px] text-muted-foreground sm:block">Exact total {formatVnd(grandTotal)}, rounded up to the next 100,000</p>
             </div>
           </motion.aside>
         </motion.div>

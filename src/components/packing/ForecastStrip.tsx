@@ -13,11 +13,11 @@ export function ForecastStrip() {
   if (!data) return <p className="text-xs text-white/70">{status === 'error' ? 'Live forecast unavailable. The list shows every weather item as recommended.' : 'Loading the live forecast...'}</p>
   const snaps = daySnapshots(data)
   return (
-    <div className="grid grid-cols-5 gap-2">
+    <div className="no-scrollbar -mx-1 flex snap-x gap-2 overflow-x-auto px-1 pb-1 sm:mx-0 sm:grid sm:grid-cols-5 sm:overflow-visible sm:px-0">
       {snaps.map((s, i) => {
         const Icon = s.rain === 'likely' ? CloudRain : s.rain === 'possible' ? CloudSun : Sun
         return (
-          <motion.div key={s.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 * i }} className="rounded-2xl bg-white/12 p-2 text-center backdrop-blur" title={s.worstPlace ? `Worst: ${getPlace(s.worstPlace).name}` : undefined}>
+          <motion.div key={s.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1 * i }} className="min-w-[4.9rem] flex-1 shrink-0 snap-start whitespace-nowrap rounded-2xl bg-white/12 p-2 text-center backdrop-blur" title={s.worstPlace ? `Worst: ${getPlace(s.worstPlace).name}` : undefined}>
             <div className="font-mono text-[10px] uppercase tracking-wider text-white/75">{s.label}</div>
             <Icon className={cn('mx-auto my-1 h-6 w-6', s.rain === 'likely' ? 'animate-bounce text-sky-200' : s.rain === 'possible' ? 'text-amber-200' : 'text-yellow-200')} />
             <div className="font-mono text-xs font-bold text-white">{s.tMin ?? '-'}-{s.tMax ?? '-'}°</div>

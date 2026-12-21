@@ -13,7 +13,7 @@ interface MapControlsProps {
 }
 
 const base =
-  'inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs font-semibold shadow-lg backdrop-blur transition cursor-pointer'
+  'inline-flex items-center gap-1.5 rounded-full px-3.5 py-2.5 text-xs sm:py-1.5 font-semibold shadow-lg backdrop-blur transition cursor-pointer'
 
 export function MapControls(p: MapControlsProps) {
   return (

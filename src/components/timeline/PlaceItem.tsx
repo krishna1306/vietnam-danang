@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
-import { AlertTriangle, Banknote, BookOpen, CheckCircle2, ChevronDown, ExternalLink, ListOrdered, Map as MapIcon } from 'lucide-react'
+import { AlertTriangle, Banknote, BookOpen, CheckCircle2, ChevronDown, Compass, ExternalLink, ListOrdered, Map as MapIcon } from 'lucide-react'
 import type { DayId, Place } from '@/types/trip'
 import { buildGoogleMapsUrl, cn } from '@/lib/utils'
 import { CATEGORY_META } from '@/lib/icons'
 import { checkHours } from '@/lib/hours'
 import { formatVnd } from '@/lib/cash'
+import { useParkGuide } from '@/context/ParkGuideContext'
 import { InsideSteps } from './InsideSteps'
 import { PlaceWeatherOverlay, PlaceWeatherPanel } from '@/components/weather/PlaceWeather'
 
@@ -28,6 +29,7 @@ export function PlaceItem({ place, dayId, stopNumber, start, until, note, accent
   const meta = CATEGORY_META[place.category]
   const check = checkHours(place.hours, start, until)
   const [stepsOpen, setStepsOpen] = useState(true)
+  const parkGuide = useParkGuide()
   const required = place.fees.filter((f) => !f.optional && f.vnd > 0)
 
   return (
@@ -69,12 +71,21 @@ export function PlaceItem({ place, dayId, stopNumber, start, until, note, accent
             </div>
           </div>
 
-          <div className="mt-4 flex flex-wrap items-center gap-2" onClick={(e) => e.stopPropagation()}>
-            <button type="button" onClick={onOpenGuide} className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground shadow-sm transition hover:opacity-90 cursor-pointer">
+          {place.deepDive && (
+            <button type="button" onClick={(e) => { e.stopPropagation(); parkGuide.open(place) }} className="mt-4 flex w-full items-center gap-3 rounded-2xl bg-gradient-to-r from-[#E4572E] to-[#D96B27] px-4 py-3 text-left text-white shadow-lg transition hover:brightness-110 cursor-pointer">
+              <Compass className="h-6 w-6 shrink-0" />
+              <span className="min-w-0">
+                <span className="block text-sm font-bold">Deep dive: park map and best route</span>
+                <span className="block text-[11px] opacity-90">Cable car lines, where to go first, and a family-friendly path</span>
+              </span>
+            </button>
+          )}
+          <div className="mt-3 flex flex-wrap items-center gap-2" onClick={(e) => e.stopPropagation()}>
+            <button type="button" onClick={onOpenGuide} className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2.5 text-xs font-semibold text-primary-foreground shadow-sm transition hover:opacity-90 cursor-pointer">
               <BookOpen className="h-3.5 w-3.5" />
               History and icons
             </button>
-            <button type="button" onClick={onSelect} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-2 text-xs font-semibold text-foreground transition hover:bg-secondary cursor-pointer">
+            <button type="button" onClick={onSelect} className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-2.5 text-xs font-semibold text-foreground transition hover:bg-secondary cursor-pointer">
               <MapIcon className="h-3.5 w-3.5" />
               Show on map
             </button>

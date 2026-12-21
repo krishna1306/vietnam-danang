@@ -46,7 +46,7 @@ export function InsideSteps({ steps, withStory = false, accent }: InsideStepsPro
                   {step.hours}
                 </span>
                 {!withStory && (
-                  <button type="button" onClick={() => setOpenStory(openStory === i ? null : i)} className="inline-flex items-center gap-1 rounded-full border border-border px-2 py-0.5 text-muted-foreground transition hover:text-foreground cursor-pointer">
+                  <button type="button" onClick={() => setOpenStory(openStory === i ? null : i)} className="inline-flex items-center gap-1 rounded-full border border-border px-2.5 py-1.5 text-muted-foreground transition hover:text-foreground cursor-pointer">
                     The story
                     <ChevronDown className={cn('h-3 w-3 transition-transform', showStory && 'rotate-180')} />
                   </button>

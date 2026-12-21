@@ -66,7 +66,7 @@ export default function PackingView() {
         <div className="flex flex-wrap items-center gap-2">
           <div className="flex gap-1.5">
             {OWNERS.map((o) => (
-              <button key={o.id} type="button" onClick={() => setOwner(o.id)} aria-pressed={owner === o.id} className={cn('relative rounded-full px-3.5 py-1.5 text-xs font-semibold ring-1 transition cursor-pointer', owner === o.id ? 'text-white ring-primary' : 'bg-card text-muted-foreground ring-border hover:text-foreground')}>
+              <button key={o.id} type="button" onClick={() => setOwner(o.id)} aria-pressed={owner === o.id} className={cn('relative rounded-full px-4 py-2.5 text-xs font-semibold ring-1 transition cursor-pointer', owner === o.id ? 'text-white ring-primary' : 'bg-card text-muted-foreground ring-border hover:text-foreground')}>
                 {owner === o.id && <motion.span layoutId="pack-owner" className="absolute inset-0 rounded-full bg-primary" transition={{ type: 'spring', stiffness: 400, damping: 32 }} />}
                 <span className="relative">{o.label}</span>
               </button>

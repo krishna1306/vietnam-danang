@@ -16,9 +16,9 @@ export function TimelineRow({ time, icon, color, isLast, children }: TimelineRow
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, margin: '0px 0px -60px 0px' }}
       transition={{ type: 'spring', stiffness: 140, damping: 20 }}
-      className="grid grid-cols-[4.4rem_2.75rem_1fr] gap-x-2 sm:grid-cols-[5.4rem_3.25rem_1fr] sm:gap-x-3"
+      className="grid grid-cols-[2.5rem_1fr] gap-x-2.5 sm:grid-cols-[5.4rem_3.25rem_1fr] sm:gap-x-3"
     >
-      <div className="pt-2.5 text-right font-mono text-xs font-semibold text-muted-foreground sm:text-sm">{time}</div>
+      <div className="hidden pt-2.5 text-right font-mono text-xs font-semibold text-muted-foreground sm:block sm:text-sm">{time}</div>
       <div className="relative flex justify-center">
         {!isLast && (
           <motion.span
@@ -42,7 +42,10 @@ export function TimelineRow({ time, icon, color, isLast, children }: TimelineRow
           {icon}
         </motion.span>
       </div>
-      <div className="min-w-0 pb-7">{children}</div>
+      <div className="min-w-0 pb-7">
+        <div className="mb-1.5 font-mono text-xs font-bold tracking-wide text-primary sm:hidden">{time}</div>
+        {children}
+      </div>
     </motion.li>
   )
 }

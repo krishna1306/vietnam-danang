@@ -11,6 +11,7 @@ import {
   ListOrdered,
   MapPin,
   CalendarCheck,
+  Compass,
   Sparkles,
   Ticket,
   X,
@@ -18,6 +19,7 @@ import {
 import type { Place } from '@/types/trip'
 import { getDay, getPlaceAppearances } from '@/lib/trip'
 import { formatVnd } from '@/lib/cash'
+import { useParkGuide } from '@/context/ParkGuideContext'
 import { PlaceWeatherPanel } from '@/components/weather/PlaceWeather'
 import { InsideSteps } from '@/components/timeline/InsideSteps'
 import { buildGoogleMapsUrl, cn } from '@/lib/utils'
@@ -35,6 +37,7 @@ export function PlaceDetailDrawer({
   isIconSpotted,
   onToggleSpottedIcon,
 }: PlaceDetailDrawerProps) {
+  const parkGuide = useParkGuide()
   useEffect(() => {
     if (!place) return
     const onKeyDown = (e: KeyboardEvent) => {
@@ -112,6 +115,12 @@ export function PlaceDetailDrawer({
                   <ExternalLink className="h-3.5 w-3.5" />
                   Open in Google Maps
                 </a>
+                {place.deepDive && (
+                  <button type="button" onClick={() => parkGuide.open(place)} className="inline-flex items-center gap-1.5 rounded-xl bg-[#E4572E] px-4 py-2.5 text-xs font-semibold text-white transition hover:brightness-110 cursor-pointer">
+                    <Compass className="h-3.5 w-3.5" />
+                    Deep dive map
+                  </button>
+                )}
               </div>
 
               <div className="flex flex-wrap gap-2">

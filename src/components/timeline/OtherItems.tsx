@@ -51,9 +51,9 @@ export function MealItem({ slot, selectedFoodId, onShowFood }: MealItemProps) {
                 {r.inHotel ? (
                   <span className="rounded-full bg-secondary px-3 py-1.5 font-semibold text-muted-foreground">At the hotel (see the hotel pin)</span>
                 ) : (
-                  <button type="button" onClick={() => onShowFood(r.id)} className="inline-flex items-center gap-1.5 rounded-full bg-primary px-3 py-1.5 font-semibold text-primary-foreground transition hover:opacity-90 cursor-pointer"><MapIcon className="h-3.5 w-3.5" />Show on map</button>
+                  <button type="button" onClick={() => onShowFood(r.id)} className="inline-flex items-center gap-1.5 rounded-full bg-primary px-3.5 py-2.5 font-semibold text-primary-foreground transition hover:opacity-90 cursor-pointer"><MapIcon className="h-3.5 w-3.5" />Show on map</button>
                 )}
-                <a href={buildGoogleMapsUrl(r.name, r.coords)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1.5 font-semibold text-foreground transition hover:bg-secondary"><ExternalLink className="h-3.5 w-3.5" />Google Maps</a>
+                <a href={buildGoogleMapsUrl(r.name, r.coords)} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 rounded-full border border-border px-3.5 py-2.5 font-semibold text-foreground transition hover:bg-secondary"><ExternalLink className="h-3.5 w-3.5" />Google Maps</a>
               </div>
             </motion.div>
           )

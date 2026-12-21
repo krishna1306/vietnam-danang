@@ -75,6 +75,72 @@ export interface InsideStop {
   diningId?: string
 }
 
+export type ParkLevel = 'base' | 'mid' | 'summit'
+export type ParkKind = 'gate' | 'station' | 'sight' | 'food' | 'service' | 'spiritual' | 'family'
+export type Effort = 'easy' | 'moderate' | 'hard'
+
+export interface ParkPoint {
+  id: string
+  name: string
+  kind: ParkKind
+  level: ParkLevel
+  coords: [number, number]
+  approx?: boolean
+  blurb: string
+  time?: string
+  fee?: string
+  effort?: Effort
+  effortNote?: string
+  rainy?: 'covered' | 'indoor' | 'exposed'
+  tips?: string[]
+}
+
+export interface ParkLine {
+  id: string
+  name: string
+  from: string
+  to: string
+  color: string
+  minutes: string
+  note: string
+  recommended?: boolean
+  coords: Array<[number, number]>
+}
+
+export interface ParkStep {
+  n: number
+  title: string
+  pointId: string
+  ride?: { lineId: string; reverse?: boolean }
+  clock: string
+  duration: string
+  why: string
+  family: string
+  skip?: boolean
+}
+
+export interface ParkArrivalStep {
+  title: string
+  detail: string
+  pointId?: string
+}
+
+export interface ParkGuide {
+  title: string
+  intro: string
+  officialMap: { label: string; url: string }
+  checked: string
+  sources: string[]
+  recommendedLineId: string
+  alerts: string[]
+  arrival: ParkArrivalStep[]
+  lines: ParkLine[]
+  points: ParkPoint[]
+  steps: ParkStep[]
+  alternatives: Array<{ title: string; detail: string }>
+  forFamily: string[]
+}
+
 export interface PlaceBase {
   id: string
   name: string
@@ -98,10 +164,11 @@ export interface Place extends PlaceBase {
   fees: FeeLine[]
   inside: InsideStop[]
   checked: string
+  deepDive?: ParkGuide
 }
 
 export type PlaceDetails = Pick<Place, 'hours' | 'fees' | 'checked'> &
-  Partial<Pick<Place, 'inside' | 'history' | 'bestTimeToVisit' | 'suggestedDuration' | 'tips' | 'iconsToSpot' | 'summary' | 'tagline'>>
+  Partial<Pick<Place, 'inside' | 'deepDive' | 'history' | 'bestTimeToVisit' | 'suggestedDuration' | 'tips' | 'iconsToSpot' | 'summary' | 'tagline'>>
 
 export interface Restaurant {
   id: string

@@ -316,3 +316,16 @@
 .trip-pin--food { width: 32px; height: 40px; }
 .trip-pin--food .trip-pin__body { inset: 0 0 7px 0; border-width: 2.5px; }
 .trip-pin--food .trip-pin__name { bottom: 46px; background: #7a2e0a; }
+
+@media (pointer: coarse) {
+  .maplibregl-ctrl-group button { width: 40px; height: 40px; }
+}
+
+.park-pin { position: relative; display: flex; flex-direction: column; align-items: center; cursor: pointer; background: none; border: 0; padding: 0; }
+.park-pin__body { display: flex; width: 34px; height: 34px; align-items: center; justify-content: center; border-radius: 9999px; background: var(--pin); border: 3px solid #fff; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35); transition: transform 0.2s, box-shadow 0.2s; }
+.park-pin--small .park-pin__body { width: 26px; height: 26px; border-width: 2.5px; }
+.park-pin__name { position: absolute; bottom: calc(100% + 6px); white-space: nowrap; font: 600 11px var(--font-sans); color: #fff; background: rgba(15, 23, 42, 0.9); padding: 3px 9px; border-radius: 9999px; opacity: 0; transform: translateY(4px); transition: opacity 0.18s, transform 0.18s; pointer-events: none; }
+.park-pin:hover .park-pin__name, .park-pin[data-selected='true'] .park-pin__name { opacity: 1; transform: none; z-index: 5; }
+.park-pin[data-selected='true'] .park-pin__body { transform: scale(1.25); box-shadow: 0 0 0 4px rgba(255, 217, 15, 0.75), 0 6px 14px rgba(0, 0, 0, 0.4); }
+.park-step { display: flex; width: 22px; height: 22px; align-items: center; justify-content: center; border-radius: 9999px; background: #e4572e; color: #fff; border: 2px solid #fff; font: 700 11px var(--font-mono); box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4); pointer-events: none; }
+.park-step--skip { background: #64748b; }

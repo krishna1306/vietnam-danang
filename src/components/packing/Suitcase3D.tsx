@@ -47,7 +47,7 @@ export default function Suitcase3D({ progress }: { progress: number }) {
     const body = new THREE.Mesh(new RoundedBoxGeometry(2.3, 0.95, 1.5, 4, 0.1), mat(CASE))
     rig.add(body)
     const lining = new THREE.Mesh(new THREE.BoxGeometry(2.05, 0.04, 1.25), mat(0xf6edd8, 0.9))
-    lining.position.y = 0.45
+    lining.position.y = 0.49
     rig.add(lining)
     const hinge = new THREE.Group()
     hinge.position.set(0, 0.47, -0.75)
@@ -86,7 +86,7 @@ export default function Suitcase3D({ progress }: { progress: number }) {
       rig.add(box)
     }
 
-    let lidAngle = -2.05
+    let lidAngle = -2.25
     let spin = 0
     let raf = 0
     let running = true
@@ -101,7 +101,7 @@ export default function Suitcase3D({ progress }: { progress: number }) {
     const frame = () => {
       raf = 0
       const done = target.current >= 1
-      const want = done ? 0 : -2.05
+      const want = done ? 0 : -2.25
       lidAngle += (want - lidAngle) * (reduced ? 1 : 0.09)
       const filled = Math.round(target.current * SLOTS)
       let settling = Math.abs(want - lidAngle) > 0.002

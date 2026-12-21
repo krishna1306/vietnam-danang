@@ -13,6 +13,8 @@ import { PlaceDetailDrawer } from '@/components/PlaceDetailDrawer'
 import { WeatherProvider } from '@/context/WeatherContext'
 import { CashProvider } from '@/context/CashContext'
 import { CashDrawer } from '@/components/cash/CashDrawer'
+import { ParkGuideProvider } from '@/context/ParkGuideContext'
+import { ParkDeepDive } from '@/components/park/ParkDeepDive'
 
 const PackingView = lazy(() => import('@/components/packing/PackingView'))
 
@@ -37,6 +39,7 @@ export function App() {
   return (
     <WeatherProvider>
     <CashProvider>
+    <ParkGuideProvider>
     <MotionConfig reducedMotion="user">
       <div className="coastal-grain min-h-screen bg-background text-foreground">
         <div className="mx-auto max-w-7xl space-y-8 px-3 py-4 sm:px-6 lg:px-8 lg:py-8">
@@ -79,9 +82,11 @@ export function App() {
         </div>
 
         <CashDrawer />
+        <ParkDeepDive />
         <PlaceDetailDrawer place={drawerPlace} onClose={() => setDrawerPlace(null)} isIconSpotted={isSpotted} onToggleSpottedIcon={toggleSpotted} />
       </div>
     </MotionConfig>
+    </ParkGuideProvider>
     </CashProvider>
     </WeatherProvider>
   )
